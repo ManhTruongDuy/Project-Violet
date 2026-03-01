@@ -1,0 +1,2964 @@
+fileFormatVersion: 2
+guid: 55667245d2112924e9c132ddb72730a5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2660045408297545337
+    second: reg1_enemy_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: reg1_enemy_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1530
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78114007bce951bd0800000000000000
+      internalID: -2660045408297545337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_1
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1530
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7277f33126a66bd47af694de2282b2fe
+      internalID: 2016919512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_2
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 1530
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b788c22cd94a64469dcae4ef5b91b98
+      internalID: 1817675261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_3
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 1530
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b4b6a37109b4d64c806fc04390a8519
+      internalID: -39546797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_4
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 1530
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71cc22d49c90aaa4a9c1e5cbc00e61d9
+      internalID: -1619465748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_5
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1530
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 305138197b2907e4a9d943d903353148
+      internalID: 420174834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_6
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 1530
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34a26fb875c4d2540878b307158a0365
+      internalID: 489513953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_7
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1530
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00c3dc9482aa4ac40be22c7694be339f
+      internalID: 1771854865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1429
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b95c86da7462a624da8adc98d67b8bf6
+      internalID: -2058844036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_11
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1429
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0604aa10e0713c2498a5dbcec415e3c0
+      internalID: 309641695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_12
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 1429
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49e280a6f7656fe4893b04604790a51d
+      internalID: 405639823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_13
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 1429
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1efdeab0b7ad3744a1f644d65efca29
+      internalID: 1867461310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_14
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 1429
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dd4b0fafe1ae95419ce9a6c17146ebe
+      internalID: 1004177390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_15
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1429
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 139be25a3c237cf45a67560f98805f36
+      internalID: -928092242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_20
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1337
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c129bf79a00d90a45a6aaef2b0b9f1f3
+      internalID: 679585668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_21
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1337
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4c4caf9a13b70e4dbb6fce63c3e76e8
+      internalID: -775281470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_22
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 1337
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7207ff51b26274d4b9a50b3171540366
+      internalID: 1474703000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_23
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 1337
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25db497c929f4c04b832612e2c720fe9
+      internalID: 1174686206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_24
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 1337
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aea4f6d89da2b8840b4071ed38519b09
+      internalID: -608264320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_25
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1337
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f54bcd32752af6a45b85bb3af32b153b
+      internalID: -1339197134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_30
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1245
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbe672613f33068408936e2fd8cb96cc
+      internalID: 826699469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_31
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1245
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdd66da907f4aa64a96f51418c0c6499
+      internalID: -1666816015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_32
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 1245
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a81ce651b8455bc468e59675b66e011a
+      internalID: -891493444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_33
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 1245
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 269e31bcf30617541bedeb156a5da1ee
+      internalID: 147035350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_34
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 1245
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7466aa57c24432e49bee4f74447701a1
+      internalID: 1973963022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_35
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1245
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7546ff9619c795246b72e46f68877bca
+      internalID: 1061933106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_40
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1153
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2491faed5ce107943b73f0bca3b1139c
+      internalID: 1202330266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_41
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1153
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3d4eacf728ade5449f19a0825fa04a5
+      internalID: -304977965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_42
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 1153
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e093f3d7f636eaf4eb8787e1db3cb6b6
+      internalID: 177055682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_43
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 1153
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f8c8fe95761e3c46842500c9f5c0b0d
+      internalID: 1196939637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_44
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 1153
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 035132320b7cba847920507e19388372
+      internalID: -89443718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_45
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1153
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3d5b059dcb79c04a8994ced7b8c6d23
+      internalID: -1176319413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_50
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1052
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba57d924fb79e9a45a9571a6f8247f3e
+      internalID: -1358415234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_51
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1052
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f303273d42cc4d439f7ff90fddea783
+      internalID: 950852869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_52
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 1052
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ff6a169220307f44bcafa2d1721e5cc
+      internalID: 1708538813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_53
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 1052
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abc2cc461120d9543a820d2f6e0c135e
+      internalID: 10420786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_54
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 1052
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 722f77d18259fb04684e03365ca6e66a
+      internalID: 973449272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_55
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1052
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89aab1f638e45b34780c5b12c81bc765
+      internalID: 1290873620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_56
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 1052
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31aa93ce47fda2c48a0b37071e8e3641
+      internalID: -864242782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_57
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1052
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df8ee8ab60ccf394aa3a03bad75c240c
+      internalID: -229479592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_58
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1052
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c266035d7bfb584aa5df0ef98aeb1f7
+      internalID: -556244390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_60
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 960
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bd264fe1cc5324408ea883cbda24acf
+      internalID: 1617498271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_61
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 960
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebf8047ccf6b4524fa7b647326475c85
+      internalID: 1172260859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_62
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 960
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f0db1d30c437d949a13cacd204df6b6
+      internalID: -713713377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_63
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 960
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a005220c439dace43b4f7349f35ed3bc
+      internalID: 110945174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_64
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 960
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2c787c77ff57264dadc1bad46c20915
+      internalID: 2068957096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_65
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 960
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0f0457bf0fba91489cc26e0e42f39ee
+      internalID: -1269423977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_66
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 960
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ac691ddcda2e5e4990213ca7fdeaea8
+      internalID: -74619702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_67
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 960
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe39b7a9e332e3458f20b097407cb13
+      internalID: 874926902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_68
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 960
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13770dbe988febd4e94986ab7226eba4
+      internalID: -1703652331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_70
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 868
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3f4c913e6a1678498b02388f5288d5b
+      internalID: -1594492731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_71
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 868
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37c93869cb5943843be29d3a962d32c1
+      internalID: -1279462331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_72
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 868
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 889446fef7c568b4180c08025c71196f
+      internalID: 1165994855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_73
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 868
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 320fc1b77ba26204e8bd26d8859f01c8
+      internalID: -2046604034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_74
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 868
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fbb31873980d9a469a8b89f61847a81
+      internalID: -305766047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_75
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 868
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 778380816082663478dc391436b593de
+      internalID: -1178410699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_76
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 868
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbd01deb14ad2ff4ca6c41ee3f63881c
+      internalID: -2016521486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_77
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 868
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f01fd43dc6ee3143866a78c1d68e323
+      internalID: -766836695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_80
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 767
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3b34b1be4e0e7042ae6ca112a140526
+      internalID: 1090137076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_81
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 767
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db4011d3d0e6c044baf2c7881160d377
+      internalID: 1180964466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_82
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 767
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 383cf2409c6550e40abf3f652cfe99b9
+      internalID: 1785819132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_83
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 767
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62513b2ad48f55d49a8a6fdd75d30bd0
+      internalID: 849253569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_84
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 767
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51ac049c1dab50241bec6aa740e2264f
+      internalID: -974935879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_90
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 671
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5c95a7405c6c474b879d73a2d156b8d
+      internalID: 487631290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_91
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 671
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e747afdc3a22c244496e3ba1c1d62c37
+      internalID: 1818085773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_92
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 671
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 714163c733fc8614cb3abfc1efe6a7d1
+      internalID: -1209485110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_93
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 671
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44326b99b2759ca4592f9619ce295415
+      internalID: 1094299106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_94
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 671
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59f424765607ff641bd71c64d91ce0e5
+      internalID: 380787276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_95
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 671
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e09eb3c83716f2440a82af5bda3dab60
+      internalID: 2117511296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_96
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 671
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54b888a4938bac646b4940a9e2e15e75
+      internalID: 311058616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_97
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 671
+        width: 80
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e298357334b99524d9a2f0cc9cd9b6c1
+      internalID: 688656981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_98
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 671
+        width: 80
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8212aaf379a26704f94f849dd4d7e28c
+      internalID: 1363615953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_100
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 571
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90b064d2850bb6949a97b107630bfae3
+      internalID: 1096312918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_101
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 571
+        width: 80
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8654da25e6e8b6e45b99d8a40ed76ea1
+      internalID: -761049601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_102
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 571
+        width: 80
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cddd236265dc8aa438aa587d855ab375
+      internalID: 1979378981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_103
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 571
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a206bdbcd80a57942bbd43fc2ec5eda4
+      internalID: 783385599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_104
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 571
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd59ea8afef76a745b732884a5b11001
+      internalID: -830268005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_105
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 571
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7c88797e21adfe4ca44c054d035510c
+      internalID: 1886288467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_106
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 571
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f6cd1fe5a8ea77428086d4faadd1fa0
+      internalID: -1935822969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_107
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 571
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33a01e8d68e33f04abf1e575c2464817
+      internalID: -968953961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_108
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 571
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 515646c221253ef4baf7f113b23b2057
+      internalID: 1088110903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_109
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 571
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e00d7b4d8dcba34b86e190bbcc89c9e
+      internalID: 703100350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_110
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 479
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11fc0abf957046948b5bb6c303707b9a
+      internalID: 1253926188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_111
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 479
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 531b370fdda29464c8208186296c790c
+      internalID: -1194193118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_112
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 479
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4e12299d1f01394b85aa03b58cbfa76
+      internalID: 687207976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_113
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 479
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8060b8845b0d91942a47a03c93d2d2b2
+      internalID: 1500989670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_114
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 479
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7436054553315414697c959fce12ac5b
+      internalID: 746164780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_115
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 479
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b870f4468ba567045bd9c33d42554a49
+      internalID: -1737466686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_116
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 479
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c97401c5a39d4774ab4bbfae651098db
+      internalID: 170041922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_117
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 479
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 831e8e6c2836dfd4cac1867f79f38f39
+      internalID: 928486577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_120
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 276
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f5367b0f262a87478bd393802109064
+      internalID: -635484191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_121
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 276
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da61777474cdfa840b9c41b3226b9c41
+      internalID: 551038316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_122
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 276
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f13b433508ca3d04895c9b4c5944e0f2
+      internalID: -1464921162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_123
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 276
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13abbb5e5deda2342a22695405f37729
+      internalID: 1248099826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_124
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 276
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17f1296c9a90cb448a10a706bc7fdb01
+      internalID: -1854799113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_125
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 276
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20b0715d639d3cb41ac1aa347ec49f18
+      internalID: 1060469406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_126
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 276
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef18126693e29e34abd5cd3f3f9e2acf
+      internalID: 1414887206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_127
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 276
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61baab7c627074347893961467cbf65a
+      internalID: -82018267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_128
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 276
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b839f5ee39c7c7c4db9d1d6c87a6a185
+      internalID: 1851992677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_129
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 276
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc30b041648f3e04a89a370d5d9c586d
+      internalID: -783579046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_130
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 185
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 025c6426182f2ed42aa717517c3b67a5
+      internalID: 820076804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_131
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 185
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd1fe9161eb8a244892aeb77940ec26e
+      internalID: -216517335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_132
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 185
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12e93a0ad392e4d42a87471ae9609e13
+      internalID: 555157076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_133
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 185
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9c96dcb18f001b49a1ed57b9cc9e6aa
+      internalID: 317217155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_134
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 185
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbbf0e4731c3e1e409b523438d3c3475
+      internalID: -1644193112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_135
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 185
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9e54cccd77f6704e871908ea202ea14
+      internalID: -1952428402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_136
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 185
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 400f3030f470cc64d8734653ab0ee5d8
+      internalID: 810453296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_140
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 93
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c92d270307a9aae49810e107d504f678
+      internalID: 642306044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_141
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 93
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab98979567e57184991835b4a3e72bd0
+      internalID: 1356934771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_142
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 93
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93b4f706424d82d478e26a9b69236e8f
+      internalID: 1849209172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_143
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 93
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 028d16a331b95bb4b9b4d83c81039f4b
+      internalID: 1193567876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_144
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 93
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bce834243f9a4449bb4b24543ab1329
+      internalID: -1447767470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_145
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 93
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27f9aafa1069077488002955c6c7aea9
+      internalID: -1081376393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_146
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 93
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e116968636bb46d4990b00c841f9d874
+      internalID: -359060660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_147
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 93
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f89e5e571cd510b4bb1702d9253e0c4a
+      internalID: 226297855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_150
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a19f1dd9d30a01443a26090bbb664b52
+      internalID: 268097339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_151
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 881acb88fb9a9ed4d970913f7745b2b1
+      internalID: 934504841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_152
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 1
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad82892865ba2cd49a26b66dc31a358f
+      internalID: 2106944389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_153
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 1
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 433c7a5392e0b61429c9a8f61272bcbd
+      internalID: -1765374626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_154
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 1
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95f8911688b1a7849b2609d95a1aec73
+      internalID: 1730415477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_155
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 086dd64048686f2458e48ccab2ff676b
+      internalID: 1971500886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: reg1_enemy_156
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 1
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47a6895a025bfc644bf61075703b19fb
+      internalID: 1186836551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 972e1dac6301ec940923633bae06db60
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      reg1_enemy_0: -2660045408297545337
+      reg1_enemy_1: 2016919512
+      reg1_enemy_10: -2058844036
+      reg1_enemy_100: 1096312918
+      reg1_enemy_101: -761049601
+      reg1_enemy_102: 1979378981
+      reg1_enemy_103: 783385599
+      reg1_enemy_104: -830268005
+      reg1_enemy_105: 1886288467
+      reg1_enemy_106: -1935822969
+      reg1_enemy_107: -968953961
+      reg1_enemy_108: 1088110903
+      reg1_enemy_109: 703100350
+      reg1_enemy_11: 309641695
+      reg1_enemy_110: 1253926188
+      reg1_enemy_111: -1194193118
+      reg1_enemy_112: 687207976
+      reg1_enemy_113: 1500989670
+      reg1_enemy_114: 746164780
+      reg1_enemy_115: -1737466686
+      reg1_enemy_116: 170041922
+      reg1_enemy_117: 928486577
+      reg1_enemy_118: 1520431600
+      reg1_enemy_119: 768206573
+      reg1_enemy_12: 405639823
+      reg1_enemy_120: -635484191
+      reg1_enemy_121: 551038316
+      reg1_enemy_122: -1464921162
+      reg1_enemy_123: 1248099826
+      reg1_enemy_124: -1854799113
+      reg1_enemy_125: 1060469406
+      reg1_enemy_126: 1414887206
+      reg1_enemy_127: -82018267
+      reg1_enemy_128: 1851992677
+      reg1_enemy_129: -783579046
+      reg1_enemy_13: 1867461310
+      reg1_enemy_130: 820076804
+      reg1_enemy_131: -216517335
+      reg1_enemy_132: 555157076
+      reg1_enemy_133: 317217155
+      reg1_enemy_134: -1644193112
+      reg1_enemy_135: -1952428402
+      reg1_enemy_136: 810453296
+      reg1_enemy_137: 1438484994
+      reg1_enemy_138: -1326183656
+      reg1_enemy_139: -2037829611
+      reg1_enemy_14: 1004177390
+      reg1_enemy_140: 642306044
+      reg1_enemy_141: 1356934771
+      reg1_enemy_142: 1849209172
+      reg1_enemy_143: 1193567876
+      reg1_enemy_144: -1447767470
+      reg1_enemy_145: -1081376393
+      reg1_enemy_146: -359060660
+      reg1_enemy_147: 226297855
+      reg1_enemy_148: -1732576115
+      reg1_enemy_149: -1738721592
+      reg1_enemy_15: -928092242
+      reg1_enemy_150: 268097339
+      reg1_enemy_151: 934504841
+      reg1_enemy_152: 2106944389
+      reg1_enemy_153: -1765374626
+      reg1_enemy_154: 1730415477
+      reg1_enemy_155: 1971500886
+      reg1_enemy_156: 1186836551
+      reg1_enemy_157: -855150919
+      reg1_enemy_158: 637864016
+      reg1_enemy_159: -1602037295
+      reg1_enemy_16: 1349566432
+      reg1_enemy_17: 908209640
+      reg1_enemy_18: -1797630077
+      reg1_enemy_19: 1020503340
+      reg1_enemy_2: 1817675261
+      reg1_enemy_20: 679585668
+      reg1_enemy_21: -775281470
+      reg1_enemy_22: 1474703000
+      reg1_enemy_23: 1174686206
+      reg1_enemy_24: -608264320
+      reg1_enemy_25: -1339197134
+      reg1_enemy_26: 2075236049
+      reg1_enemy_27: -1837220090
+      reg1_enemy_28: -850216943
+      reg1_enemy_29: -1255923958
+      reg1_enemy_3: -39546797
+      reg1_enemy_30: 826699469
+      reg1_enemy_31: -1666816015
+      reg1_enemy_32: -891493444
+      reg1_enemy_33: 147035350
+      reg1_enemy_34: 1973963022
+      reg1_enemy_35: 1061933106
+      reg1_enemy_36: -735398404
+      reg1_enemy_37: -1370565493
+      reg1_enemy_38: 1001932878
+      reg1_enemy_39: 615295056
+      reg1_enemy_4: -1619465748
+      reg1_enemy_40: 1202330266
+      reg1_enemy_41: -304977965
+      reg1_enemy_42: 177055682
+      reg1_enemy_43: 1196939637
+      reg1_enemy_44: -89443718
+      reg1_enemy_45: -1176319413
+      reg1_enemy_46: 353556614
+      reg1_enemy_47: -674202760
+      reg1_enemy_48: 555925685
+      reg1_enemy_49: -374355384
+      reg1_enemy_5: 420174834
+      reg1_enemy_50: -1358415234
+      reg1_enemy_51: 950852869
+      reg1_enemy_52: 1708538813
+      reg1_enemy_53: 10420786
+      reg1_enemy_54: 973449272
+      reg1_enemy_55: 1290873620
+      reg1_enemy_56: -864242782
+      reg1_enemy_57: -229479592
+      reg1_enemy_58: -556244390
+      reg1_enemy_59: 557636300
+      reg1_enemy_6: 489513953
+      reg1_enemy_60: 1617498271
+      reg1_enemy_61: 1172260859
+      reg1_enemy_62: -713713377
+      reg1_enemy_63: 110945174
+      reg1_enemy_64: 2068957096
+      reg1_enemy_65: -1269423977
+      reg1_enemy_66: -74619702
+      reg1_enemy_67: 874926902
+      reg1_enemy_68: -1703652331
+      reg1_enemy_69: 1322573216
+      reg1_enemy_7: 1771854865
+      reg1_enemy_70: -1594492731
+      reg1_enemy_71: -1279462331
+      reg1_enemy_72: 1165994855
+      reg1_enemy_73: -2046604034
+      reg1_enemy_74: -305766047
+      reg1_enemy_75: -1178410699
+      reg1_enemy_76: -2016521486
+      reg1_enemy_77: -766836695
+      reg1_enemy_78: 1159097455
+      reg1_enemy_79: -142483703
+      reg1_enemy_8: -1448114144
+      reg1_enemy_80: 1090137076
+      reg1_enemy_81: 1180964466
+      reg1_enemy_82: 1785819132
+      reg1_enemy_83: 849253569
+      reg1_enemy_84: -974935879
+      reg1_enemy_85: -527038591
+      reg1_enemy_86: -1454428849
+      reg1_enemy_87: 1330680009
+      reg1_enemy_88: 1764435885
+      reg1_enemy_89: 1514335175
+      reg1_enemy_9: 1804350751
+      reg1_enemy_90: 487631290
+      reg1_enemy_91: 1818085773
+      reg1_enemy_92: -1209485110
+      reg1_enemy_93: 1094299106
+      reg1_enemy_94: 380787276
+      reg1_enemy_95: 2117511296
+      reg1_enemy_96: 311058616
+      reg1_enemy_97: 688656981
+      reg1_enemy_98: 1363615953
+      reg1_enemy_99: -1703011780
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
